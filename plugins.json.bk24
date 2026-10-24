@@ -76,30 +76,30 @@
         "description": "Indonesia Source",
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Funmovieslix.cs3",
         "name": "Funmovieslix"
-    },
-    {
-        "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://idlixian.com&size=16",
-        "jarFileSize": 92650,
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 23059,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Hexated,Phisher98"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "Anime",
-            "AsianDrama"
-        ],
-        "version": 1,
-        "internalName": "IdlixProvider",
-        "jarUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.jar",
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.cs3",
-        "name": "IdlixProvider"
-    },
+    }, 
+  {
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Idlix.cs3",
+    "status": 1,
+    "version": 24,
+    "name": "Idlix",
+    "internalName": "Idlix",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming film dan serial TV subtitle Indonesia terlengkap dari Idlix.",
+    "fileSize": 64897,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=z2.idlixku.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-87fb3ae04d4c64b845d5c783d5f86dbe4979b68a35ce45314ee8e77feb54ecde"
+  },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tv7.lk21.am.in&sz=%size%",
         "jarFileSize": 81231,
